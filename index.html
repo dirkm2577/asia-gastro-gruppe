@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asia Gastro Gruppe</title>
+<meta name="claude:search" content="Entwurf einer Unternehmenswebsite für eine Gruppe von Betreibern und Investoren asiatischer Großrestaurants. Die Seite stellt Erfahrung, Kompetenzen von Standortentwicklung bis Betrieb, fünf Referenzrestaurants, Angebote für Vermieter und Investoren sowie ein Kontaktformular vor. Ruhiges, gehobenes Design in warmem Stein und Schwarz mit großen Fotos der Restaurants und feiner Serifenschrift.">
+<meta name="description" content="Asia Gastro Gruppe: mehr als 20 Jahre Erfahrung in Standortentwicklung, Planung, Sourcing und Betrieb asiatischer Großrestaurants.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed and formal: hotel-group restraint, air, hairlines
+   IDEA a printed property portfolio of a hospitality group: large photographs, a serif masthead, quiet captions
+   PICTURE full-bleed restaurant photograph in the first screen, then one large photograph per restaurant
+   COLOUR warm stone #f3efe8, ink #171513, near-black bands #141210, lacquer red #8a1f17 only for fine accents
+   TYPE Bodoni Moda 400 for titles + Jost for text
+   LAYOUT laptop: photo full bleed with the title in its lower left; phone: photo band, title on it, actions under it */
+:root{color-scheme:light dark;--bg:light-dark(#f3efe8,#12110f);--ink:light-dark(#171513,#ece6dc);--mut:light-dark(#5d564d,#a79f93);--line:light-dark(#d9d1c4,#2e2a25);--dark:#141210;--ivory:#efe9df;--lac:light-dark(#8a1f17,#c9574a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.7 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{hyphens:manual;font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,5.6vw,76px)}
+h2{font-size:clamp(34px,4vw,54px)}
+h3{font-size:clamp(24px,2.2vw,30px)}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(64px,9vw,140px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.dark{background:var(--dark);color:var(--ivory)}
+.dark .mut{color:#a79f93}
+.mut{color:var(--mut)}
+.draft{background:var(--dark);color:#d8cfc2;font-size:13px;text-align:center;padding:7px 16px;border-bottom:1px solid #2e2a25}
+.draft i{font-style:normal;color:#e08a7d}
+header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:28px;max-width:1240px;margin:0 auto;padding:14px max(5vw,16px)}
+.brand{flex:none;text-decoration:none;font-family:"Bodoni Moda",serif;font-size:22px;white-space:nowrap;display:flex;align-items:baseline;gap:10px}
+.brand small{font-family:Jost,sans-serif;font-size:12px;color:var(--mut);letter-spacing:.02em}
+.links{display:flex;gap:26px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;font-size:15px;color:var(--mut);white-space:nowrap;padding:10px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.links a:hover{color:var(--ink);border-color:var(--lac)}
+.photo{background-color:#2a241e;background-size:cover;background-position:center;position:relative}
+.photo .tag{position:absolute;right:14px;top:14px;font-size:12px;color:#e9e2d6;border:1px dashed #e08a7d;padding:3px 9px;background:rgba(20,18,16,.55)}
+.hero{min-height:min(86svh,820px);display:grid;align-items:end;color:var(--ivory)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,16,.25),rgba(20,18,16,.35) 40%,rgba(20,18,16,.9)),linear-gradient(90deg,rgba(20,18,16,.7),rgba(20,18,16,.15) 70%)}
+.hero .in{position:relative;z-index:1;width:100%;padding:0 max(5vw,16px) clamp(40px,6vw,84px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:end;max-width:calc(1240px + 10vw)}
+.hero p{font-size:18px;color:#ddd5c8;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;font-size:15px;font-weight:500;text-decoration:none;border:1px solid currentColor;transition:background .25s,color .25s,border-color .25s;cursor:pointer;font-family:inherit;background:none;color:inherit}
+.btn.solid{background:var(--ivory);color:var(--dark);border-color:var(--ivory)}
+.btn.solid:hover{background:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.btn.ink{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.ink:hover{background:var(--lac);border-color:var(--lac)}
+a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--lac);outline-offset:3px}
+.statement{font-family:"Bodoni Moda",serif;font-size:clamp(26px,2.9vw,40px);line-height:1.3;max-width:28ch;margin:0}
+.intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,6vw,110px);align-items:start}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(56px,7vw,100px);border-top:1px solid var(--line)}
+.fig{padding:28px 20px 0 0}
+.fig+.fig{padding-left:22px;border-left:1px solid var(--line)}
+.fig .n{font-family:"Bodoni Moda",serif;font-size:clamp(44px,5vw,68px);line-height:1}
+.fig .n sup{font-size:.45em;color:var(--lac)}
+.fig .t{font-size:14px;color:var(--mut);margin-top:10px}
+.ph{display:inline-block;border:1px dashed var(--lac);color:var(--lac);font-size:13px;padding:3px 10px;line-height:1.45}
+.dark .ph{border-color:#e08a7d;color:#e08a7d}
+.areas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(48px,6vw,80px);border-top:1px solid #3a352f}
+.area{padding:32px 26px 0 0;position:relative}
+.area+.area{padding-left:26px;border-left:1px solid #3a352f}
+.area::before{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;background:#c9574a;transform:rotate(45deg)}
+.area+.area::before{left:22px}
+.area h3{margin-bottom:14px;font-size:clamp(22px,1.75vw,27px);hyphens:auto;overflow-wrap:break-word}
+.area p{color:#c4bbae;font-size:15.5px}
+.area ul{list-style:none;margin:20px 0 0;padding:0;font-size:15px}
+.area li{padding:10px 0;border-top:1px solid #2e2a25}
+.head2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+.ref{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center;margin-top:clamp(56px,7vw,110px)}
+.ref:nth-child(even) .photo{order:2}
+.ref .photo{aspect-ratio:4/3;overflow:hidden}
+.photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.ref:hover .photo img{transform:scale(1.03)}
+.strip{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.7fr) minmax(0,.85fr);gap:14px;margin-top:clamp(56px,7vw,100px);align-items:end}
+.strip img{display:block;width:100%;object-fit:cover}
+.strip img:nth-child(1){aspect-ratio:16/10}
+.strip img:nth-child(2){aspect-ratio:1}
+.strip img:nth-child(3){aspect-ratio:4/5}
+.ref .city{font-size:14px;color:var(--mut);margin-bottom:12px}
+.ref h3{font-size:clamp(30px,3vw,42px);margin-bottom:16px}
+.ref .concept{font-family:"Bodoni Moda",serif;font-size:20px;line-height:1.4;margin-bottom:18px}
+.ref ul{list-style:none;margin:0 0 20px;padding:0;font-size:15.5px;color:var(--mut)}
+.ref li{padding:9px 0;border-top:1px solid var(--line)}
+.ref li:last-child{border-bottom:1px solid var(--line)}
+.ref .meta{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:14px}
+.ref .meta a{text-underline-offset:4px;text-decoration-color:var(--lac)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,110px);align-items:start}
+.steps{list-style:none;margin:36px 0 0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px minmax(0,1fr);padding:18px 0;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);font-family:"Bodoni Moda",serif;font-size:28px;line-height:1;color:var(--lac)}
+.steps b{font-weight:500;display:block}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:left;padding:15px 8px 15px 0;border-bottom:1px solid var(--line);vertical-align:top}
+tr:first-child th,tr:first-child td{border-top:1px solid var(--ink)}
+th{font-weight:500;width:36%}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(48px,6vw,80px);border-top:1px solid #3a352f}
+.cols div{padding:30px 26px 0 0}
+.cols div+div{padding-left:26px;border-left:1px solid #3a352f}
+.cols h3{margin-bottom:14px}
+.cols p{color:#c4bbae;font-size:15.5px}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px 28px}
+.f{display:flex;flex-direction:column;gap:4px}
+.f.w{grid-column:1/-1}
+label{font-size:13.5px;color:var(--mut)}
+input,select,textarea{font:inherit;font-size:16px;padding:10px 0;border:0;border-bottom:1px solid var(--ink);border-radius:0;background:transparent;color:var(--ink);min-height:46px;width:100%}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 12px) 21px,calc(100% - 7px) 21px;background-size:5px 5px;background-repeat:no-repeat}
+select option{background:var(--bg);color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+.err{color:var(--lac);font-size:13px}
+.ok{grid-column:1/-1;border-top:1px solid var(--lac);padding-top:14px;font-size:15px;display:none}
+.hide{display:none}
+.addrbox{font-style:normal;margin-top:36px;border-top:1px solid var(--line)}
+.addrbox div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.addrbox a{text-underline-offset:4px;text-decoration-color:var(--lac);overflow-wrap:anywhere}
+@media(max-width:400px){.addrbox div{grid-template-columns:minmax(0,1fr);gap:2px}}
+footer{background:var(--dark);color:var(--ivory);padding:64px max(5vw,16px) 40px}
+footer .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+footer summary{cursor:pointer;min-height:46px;display:flex;align-items:center;font-size:15px}
+footer details{border-top:1px solid #2e2a25}
+footer details div{padding:0 0 18px}
+footer .ph{border-color:#e08a7d;color:#e08a7d}
+.small{font-size:13px;color:#a79f93}
+@media(max-width:1100px){.brand small{display:none}.links{gap:20px}}
+@media(max-width:900px){.areas,.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.area:nth-child(3){padding-left:0;border-left:0}.area:nth-child(3)::before{left:0}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.fig:nth-child(3){padding-left:0;border-left:0}.fig{padding-bottom:24px}}
+@media(max-width:760px){.hero .in,.intro,.head2,.ref,.two,footer .in{grid-template-columns:minmax(0,1fr)}.ref:nth-child(even) .photo{order:0}.nav{flex-wrap:wrap;gap:2px 24px;padding-bottom:2px}.links{width:100%;margin-left:0;gap:0 20px;flex-wrap:wrap;overflow:visible}.links a{padding:6px 0}header.top{position:static}.hero{min-height:560px}}
+@media(max-width:600px){.strip{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.strip img:nth-child(1){grid-column:1/-1}.strip img:nth-child(2),.strip img:nth-child(3){aspect-ratio:1}.areas,.cols{grid-template-columns:minmax(0,1fr)}.area,.area+.area,.cols div,.cols div+div{padding-left:0;border-left:0;padding-bottom:20px}.area+.area::before{left:0}form{grid-template-columns:minmax(0,1fr)}.brand small{display:none}}
+@media(max-width:480px){h1{font-size:9vw}h2{font-size:clamp(28px,8.4vw,34px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="draft">Entwurf zur Abstimmung. <i>Gestrichelt markierte Felder</i> sind Platzhalter.</div>
+
+<header class="top">
+ <nav class="nav" aria-label="Hauptnavigation">
+  <a class="brand" href="#start">Asia Gastro Gruppe <small>seit über 20 Jahren</small></a>
+  <div class="links"><a href="#ueber-uns">Über uns</a><a href="#kompetenzen">Kompetenzen</a><a href="#referenzen">Restaurants</a><a href="#vermieter">Für Vermieter</a><a href="#investoren">Für Investoren</a><a href="#kontakt">Kontakt</a></div>
+ </nav>
+</header>
+
+<main id="start">
+ <section class="photo hero" style="background-image:url(assets/img/hero.jpg);background-position:center" aria-label="Einstieg">
+    <div class="in">
+   <h1>Asiatische Großgastronomie. Geplant, gebaut und geführt aus einer Hand.</h1>
+   <div>
+    <p>Seit mehr als 20 Jahren entwickeln wir Standorte, bauen Restaurants aus und führen sie selbst. Fünf Häuser in Nordrhein-Westfalen zeigen, wie das aussieht.</p>
+    <div class="btns"><a class="btn solid" href="#vermieter">Objekt anbieten</a><a class="btn ghost" href="#investoren">Für Investoren</a></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band" id="ueber-uns">
+  <div class="in">
+   <div class="intro">
+    <p class="statement">Wir sind Gastronomen und Investoren. Wir planen nur Restaurants, die wir danach selbst betreiben.</p>
+    <div>
+     <p>Die Asia Gastro Gruppe bündelt Betreiber und Kapitalgeber, die seit mehr als 20 Jahren asiatische Restaurants führen. Wir konzentrieren uns auf große Häuser: Buffet-Restaurants mit Sushi und Live-Cooking, Hotpot und handgemachte Nudeln.</p>
+     <p>Solche Restaurants brauchen viel Technik in der Küche, eine verlässliche Versorgung mit Zutaten aus Asien und aus der Region und Teams, die hohe Gästezahlen bewältigen. Darin liegt unsere Erfahrung.</p>
+     <p><span class="ph">Gründer, Geschichte und Team: Angaben und Foto folgen</span></p>
+    </div>
+   </div>
+   <div class="figs">
+    <div class="fig"><div class="n">20<sup>+</sup></div><div class="t">Jahre Erfahrung in der Gastronomie</div></div>
+    <div class="fig"><div class="n">5</div><div class="t">Restaurants im Portfolio</div></div>
+    <div class="fig"><div class="n">4</div><div class="t">Städte in Nordrhein-Westfalen</div></div>
+    <div class="fig"><div class="n">3</div><div class="t">Konzepte: Buffet mit Live-Cooking, Hotpot, Nudelküche</div></div>
+   </div>
+   <div class="strip"><img src="assets/img/g1.jpg" alt="Sushi am Buffet im Asia Zushi Grill, Essen" loading="lazy"><img src="assets/img/g2.jpg" alt="Marmoriertes Rindfleisch bei Liu's Hotpot" loading="lazy"><img src="assets/img/g3.jpg" alt="Nudelgericht bei Noodle Jin" loading="lazy"></div>
+  </div>
+ </section>
+
+ <section class="band dark" id="kompetenzen">
+  <div class="in">
+   <div class="head2">
+    <h2>Vom leeren Objekt bis zum vollen Saal</h2>
+    <p class="mut" style="margin:0">Vier Arbeitsbereiche, alle in eigener Hand. Dadurch entstehen keine Lücken zwischen Planung und Betrieb, und Eigentümer wie Investoren haben einen Ansprechpartner.</p>
+   </div>
+   <div class="areas" id="areas"></div>
+  </div>
+ </section>
+
+ <section class="band" id="referenzen">
+  <div class="in">
+   <div class="head2">
+    <h2>Unsere Restaurants</h2>
+    <p class="mut" style="margin:0">Fünf Häuser in Düsseldorf, Essen, Heiligenhaus und Kerpen, vom jüngsten bis zum ältesten. Alle sind geöffnet und können besucht werden.</p>
+   </div>
+   <div id="refs"></div>
+  </div>
+ </section>
+
+ <section class="band" id="vermieter" style="border-top:1px solid var(--line)">
+  <div class="in two">
+   <div>
+    <h2>Für Eigentümer und Vermieter</h2>
+    <p style="margin-top:24px">Sie haben eine größere Gewerbefläche, die gastronomisch genutzt werden kann? Mit uns bekommen Sie einen Mieter, der das Restaurant selbst plant, ausbaut und betreibt und Ihnen laufende Häuser zeigen kann.</p>
+    <ol class="steps">
+     <li><div><b>Objekt schicken</b><span class="mut">Adresse, Fläche, Grundriss und Konditionen über das Formular.</span></div></li>
+     <li><div><b>Prüfung</b><span class="mut">Wir prüfen Lage, Technik und Wirtschaftlichkeit und geben Ihnen eine erste Einschätzung.</span></div></li>
+     <li><div><b>Besichtigung</b><span class="mut">Gemeinsamer Termin vor Ort. Auf Wunsch zeigen wir Ihnen eines unserer Restaurants.</span></div></li>
+     <li><div><b>Konzept und Angebot</b><span class="mut">Nutzungskonzept, Ausbauplanung und Angaben zur Betreibergesellschaft.</span></div></li>
+    </ol>
+   </div>
+   <div>
+    <h3 style="margin:10px 0 24px">Was wir suchen</h3>
+    <div class="scroll"><table>
+     <tr><th>Fläche</th><td>1.700 bis 2.000 m²</td></tr>
+     <tr><th>Lage</th><td>Einkaufszentrum, Innenstadt oder Gewerbegebiet</td></tr>
+     <tr><th>Region</th><td>Nordrhein-Westfalen</td></tr>
+     <tr><th>Nutzung</th><td>Gastronomie mit Vollküche, Abluft über Dach möglich</td></tr>
+     <tr><th>Parken</th><td>Ausreichend Stellplätze für die Größe der Fläche</td></tr>
+     <tr><th>Mietdauer</th><td>Langfristig, 10 bis 20 Jahre</td></tr>
+    </table></div>
+    <div class="btns" style="margin-top:32px"><a class="btn ink" href="#kontakt" data-topic="objekt">Objekt anbieten</a></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band dark" id="investoren">
+  <div class="in">
+   <div class="head2">
+    <h2>Für Investoren</h2>
+    <p class="mut" style="margin:0">Im persönlichen Gespräch stellen wir unsere Häuser, unsere Planung und unser Vorgehen bei neuen Standorten vor. Was wir zeigen, ist laufender Betrieb, kein Konzept auf Papier.</p>
+   </div>
+   <div class="cols">
+    <div><h3>Belegte Erfahrung</h3><p>Mehr als 20 Jahre in der Gastronomie und fünf Restaurants mit unterschiedlichen Konzepten, alle von uns geführt.</p></div>
+    <div><h3>Alle Phasen in einer Hand</h3><p>Standortwahl, Ausbau, Einkauf und Betrieb liegen bei denselben Leuten. Kosten und Zeitpläne bleiben nachvollziehbar.</p></div>
+    <div><h3>Beteiligung</h3><p>Wie eine Beteiligung aussehen kann, besprechen wir im Einzelfall.</p><span class="ph">Modelle und Mindestbeträge: Angabe folgt</span></div>
+   </div>
+   <div class="btns" style="margin-top:44px"><a class="btn solid" href="#kontakt" data-topic="invest">Gespräch anfragen</a></div>
+  </div>
+ </section>
+
+ <section class="band" id="kontakt">
+  <div class="in two">
+   <div>
+    <h2>Kontakt</h2>
+    <p style="margin-top:24px">Ob Sie ein Objekt anbieten oder sich beteiligen möchten: Schreiben Sie uns, worum es geht. Wir melden uns persönlich.</p>
+    <address class="addrbox"><div><span class="mut">E-Mail</span><a href="mailto:d.mischke@asia-gastro-gruppe.de">d.mischke@asia-gastro-gruppe.de</a></div><div><span class="mut">Telefon</span><a href="tel:+4915123524580">0151 23524580</a></div><div><span class="mut">Anschrift</span>Asia Gastro Gruppe<br>Worringer Straße 142<br>40210 Düsseldorf</div></address>
+   </div>
+   <form id="form" novalidate>
+    <div class="f w"><label for="topic">Ihr Anliegen</label><select id="topic" name="topic"><option value="objekt">Ich biete ein Objekt an</option><option value="invest">Ich interessiere mich für eine Beteiligung</option><option value="other">Etwas anderes</option></select></div>
+    <div class="f"><label for="name">Name *</label><input id="name" name="name" autocomplete="name" required><span class="err" id="e-name"></span></div>
+    <div class="f"><label for="firma">Firma</label><input id="firma" name="firma" autocomplete="organization"></div>
+    <div class="f"><label for="mail">E-Mail *</label><input id="mail" name="mail" type="email" autocomplete="email" required><span class="err" id="e-mail"></span></div>
+    <div class="f"><label for="tel">Telefon</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+    <div class="f" data-for="objekt"><label for="ort">Adresse des Objekts</label><input id="ort" name="ort"></div>
+    <div class="f" data-for="objekt"><label for="flaeche">Fläche in m²</label><input id="flaeche" name="flaeche" inputmode="numeric"></div>
+    <div class="f w"><label for="msg">Nachricht *</label><textarea id="msg" name="msg" required></textarea><span class="err" id="e-msg"></span></div>
+    <div><button class="btn ink" type="submit">Anfrage senden</button></div>
+    <div class="ok" id="ok" role="status">Danke. In dieser Vorschau ist das Formular noch nicht angebunden, es wurde nichts verschickt. Bis dahin erreichen Sie uns unter d.mischke@asia-gastro-gruppe.de.</div>
+   </form>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="in">
+  <div>
+   <div class="brand" style="font-size:26px">Asia Gastro Gruppe</div>
+   <p class="small" style="margin-top:14px">Standortentwicklung, Planung, Sourcing und Betrieb asiatischer Restaurants.<br>Worringer Straße 142, 40210 Düsseldorf<br>d.mischke@asia-gastro-gruppe.de<br>0151 23524580</p>
+  </div>
+  <div>
+   <details id="impressum"><summary>Impressum</summary><div><span class="ph">Firma, Rechtsform, Anschrift, Vertretungsberechtigte, Register, USt-IdNr., Kontakt: Angaben folgen</span></div></details>
+   <details id="datenschutz"><summary>Datenschutz</summary><div><span class="ph">Datenschutzerklärung folgt vor dem Livegang</span></div></details>
+   <p class="small" style="margin-top:20px">© 2026 Asia Gastro Gruppe</p>
+  </div>
+ </div>
+</footer>
+
+<script>
+{
+const areas=[
+ {t:"Standortentwicklung",p:"Wir prüfen ein Objekt gründlich, bevor wir uns binden.",l:["Lage, Erreichbarkeit und Umfeld","Eignung der Fläche: Abluft, Anlieferung, Genehmigung","Wirtschaftlichkeitsrechnung","Verhandlung mit Eigentümern"]},
+ {t:"Planung",p:"Wok-Linie, Sushi-Theke, Live-Cooking oder Kochfeld am Tisch: Großküchen brauchen eine eigene Planung.",l:["Raum- und Küchenkonzept","Lüftung und Abluft, bis zur Absaugung am Tisch","Ausbau und Einrichtung","Genehmigungen und Abnahmen"]},
+ {t:"Sourcing",p:"Zutaten aus Asien und aus der Region, dazu Technik und Ausstattung.",l:["Lieferanten für asiatische Spezialitäten","Fleisch, Fisch und Gemüse","Küchentechnik und Ausstattung","Einkauf für mehrere Häuser"]},
+ {t:"Betrieb",p:"Wir führen unsere Restaurants selbst, jeden Tag.",l:["Küchen- und Serviceteams","Abläufe für hohe Gästezahlen","Hygiene und Qualitätskontrolle","Reservierung, Website und Marketing"]}
+];
+document.getElementById("areas").innerHTML=areas.map(a=>`<div class="area"><h3>${a.t}</h3><p>${a.p}</p><ul>${a.l.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
+const buffet="Theken mit fertigen Gerichten und mit frischen Zutaten, die direkt zubereitet werden";
+const refs=[
+ {o:"Oktober 2026",n:"Noodle Jin",c:"Düsseldorf",img:"noodle",k:"Nudelküche aus Shanxi und Shaanxi",f:["Daoxiao Mian, mit der Klinge vom Teig geschabt","Biang Biang Mian, breit und von Hand gezogen","Unter einem Dach mit Liu's Hotpot"],a:"Worringer Straße 142, 40210 Düsseldorf",u:"https://noodlejin.wixsite.com/noodlejin",d:"noodlejin.wixsite.com"},
+ {o:"Juni 2025",n:"Liu's Hotpot",c:"Düsseldorf",img:"liu",k:"Chongqing-Hotpot der Marke Liuyishou (刘一手)",f:["Tische mit eingebauter Abluft","Separater Raum für Gruppen","Brühen von scharfem Rotöl bis vegetarisch, eigene Saucenbar"],a:"Worringer Straße 142, 40210 Düsseldorf",u:"https://liushotpot-dus.de/",d:"liushotpot-dus.de"},
+ {o:"Oktober 2024",n:"Asia Zushi Grill",c:"Essen",img:"essen",k:"Asiatisches Buffet-Restaurant mit Sushi und Mongolischem Grill",f:[buffet,"Gäste wählen die Zutaten für den Grill selbst","Vegane, glutenfreie und laktosefreie Gerichte, eigene Parkplätze"],a:"Haedenkampstraße 21, 45143 Essen",u:"https://asiazushigrill.de/",d:"asiazushigrill.de"},
+ {o:"Dezember 2022",n:"Gourmet Zhou",c:"Heiligenhaus",img:"zhou",k:"Asiatisches Buffet-Restaurant mit Sushi",f:[buffet,"All you can eat & drink, dazu à la carte und Sushi to go","Mittags und abends geöffnet"],a:"Westfalenstraße 24, 42579 Heiligenhaus",u:"https://gourmet-zhou.de/",d:"gourmet-zhou.de"},
+ {o:"Herbst 2016",n:"Gourmet Tempel",c:"Kerpen",img:"kerpen",k:"Asiatisches Buffet-Restaurant mit Sushi",f:[buffet,"Sushi"],a:"Am Falder 2/6a, 50171 Kerpen",u:null,d:"gourmettempelkerpen.de"}
+];
+const tones=["#4a3a2e","#3b342c","#463729","#4f2f27","#3f3a30"];
+document.getElementById("refs").innerHTML=refs.map((r,i)=>`<article class="ref">${r.img?`<div class="photo"><img src="assets/img/${r.img}.jpg" alt="${r.n}, ${r.c}" loading="lazy" style="object-position:${r.pos||"center"}"></div>`:`<div class="photo" style="background-image:radial-gradient(110% 90% at 60% 35%,${tones[i]},#1b1713 75%)"><span class="tag">Foto folgt</span></div>`}<div><div class="city">${r.c}, eröffnet im ${r.o}</div><h3>${r.n}</h3><div class="concept">${r.k}</div><ul>${r.f.map(x=>`<li>${x}</li>`).join("")}</ul><div class="meta"><span>${r.a}</span>${r.u?`<a href="${r.u}" target="_blank" rel="noopener">${r.d}</a>`:`<span class="mut">${r.d}</span>`}</div></div></article>`).join("");
+const topic=document.getElementById("topic");
+const sync=()=>document.querySelectorAll("[data-for]").forEach(el=>el.classList.toggle("hide",el.dataset.for!==topic.value));
+topic.addEventListener("change",sync);sync();
+document.querySelectorAll("[data-topic]").forEach(a=>a.addEventListener("click",()=>{topic.value=a.dataset.topic;sync()}));
+document.getElementById("form").addEventListener("submit",e=>{
+ e.preventDefault();
+ const checks=[["name","e-name",v=>v.trim()?"":"Bitte Ihren Namen angeben."],["mail","e-mail",v=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)?"":"Bitte eine gültige E-Mail-Adresse angeben."],["msg","e-msg",v=>v.trim()?"":"Bitte kurz beschreiben, worum es geht."]];
+ let ok=true;
+ for(const [id,eid,fn] of checks){const m=fn(document.getElementById(id).value);document.getElementById(eid).textContent=m;if(m)ok=false}
+ document.getElementById("ok").style.display=ok?"block":"none";
+});
+}
+</script>
+</body>
+</html>
