@@ -6,9 +6,8 @@
 <title>Asia Gastro Gruppe</title>
 <meta name="claude:search" content="Entwurf einer Unternehmenswebsite für eine Gruppe von Betreibern und Investoren asiatischer Großrestaurants. Die Seite stellt Erfahrung, Kompetenzen von Standortentwicklung bis Betrieb, fünf Referenzrestaurants, Angebote für Vermieter und Investoren sowie ein Kontaktformular vor. Ruhiges, gehobenes Design in warmem Stein und Schwarz mit großen Fotos der Restaurants und feiner Serifenschrift.">
 <meta name="description" content="Asia Gastro Gruppe: mehr als 20 Jahre Erfahrung in Standortentwicklung, Planung, Sourcing und Betrieb asiatischer Großrestaurants.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <style>
 /* VOICE occasion, hushed and formal: hotel-group restraint, air, hairlines
    IDEA a printed property portfolio of a hospitality group: large photographs, a serif masthead, quiet captions
@@ -125,7 +124,9 @@ textarea{min-height:110px;resize:vertical}
 @media(max-width:400px){.addrbox div{grid-template-columns:minmax(0,1fr);gap:2px}}
 footer{background:var(--dark);color:var(--ivory);padding:64px max(5vw,16px) 40px}
 footer .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
-footer summary{cursor:pointer;min-height:46px;display:flex;align-items:center;font-size:15px}
+footer .legal{display:flex;flex-direction:column;border-top:1px solid #2e2a25}
+footer .legal a{min-height:48px;display:flex;align-items:center;border-bottom:1px solid #2e2a25;text-decoration:none;font-size:15px}
+footer .legal a:hover{color:#fff}
 footer details{border-top:1px solid #2e2a25}
 footer details div{padding:0 0 18px}
 footer .ph{border-color:#e08a7d;color:#e08a7d}
@@ -139,7 +140,6 @@ footer .ph{border-color:#e08a7d;color:#e08a7d}
 </style>
 </head>
 <body>
-<div class="draft">Entwurf zur Abstimmung. <i>Gestrichelt markierte Felder</i> sind Platzhalter.</div>
 
 <header class="top">
  <nav class="nav" aria-label="Hauptnavigation">
@@ -166,7 +166,6 @@ footer .ph{border-color:#e08a7d;color:#e08a7d}
     <div>
      <p>Die Asia Gastro Gruppe bündelt Betreiber und Kapitalgeber, die seit mehr als 20 Jahren asiatische Restaurants führen. Wir konzentrieren uns auf große Häuser: Buffet-Restaurants mit Sushi und Live-Cooking, Hotpot und handgemachte Nudeln.</p>
      <p>Solche Restaurants brauchen viel Technik in der Küche, eine verlässliche Versorgung mit Zutaten aus Asien und aus der Region und Teams, die hohe Gästezahlen bewältigen. Darin liegt unsere Erfahrung.</p>
-     <p><span class="ph">Gründer, Geschichte und Team: Angaben und Foto folgen</span></p>
     </div>
    </div>
    <div class="figs">
@@ -235,7 +234,7 @@ footer .ph{border-color:#e08a7d;color:#e08a7d}
    <div class="cols">
     <div><h3>Belegte Erfahrung</h3><p>Mehr als 20 Jahre in der Gastronomie und fünf Restaurants mit unterschiedlichen Konzepten, alle von uns geführt.</p></div>
     <div><h3>Alle Phasen in einer Hand</h3><p>Standortwahl, Ausbau, Einkauf und Betrieb liegen bei denselben Leuten. Kosten und Zeitpläne bleiben nachvollziehbar.</p></div>
-    <div><h3>Beteiligung</h3><p>Wie eine Beteiligung aussehen kann, besprechen wir im Einzelfall.</p><span class="ph">Modelle und Mindestbeträge: Angabe folgt</span></div>
+    <div><h3>Beteiligung</h3><p>Wie eine Beteiligung aussehen kann, besprechen wir im persönlichen Gespräch und im Einzelfall.</p></div>
    </div>
    <div class="btns" style="margin-top:44px"><a class="btn solid" href="#kontakt" data-topic="invest">Gespräch anfragen</a></div>
   </div>
@@ -258,7 +257,8 @@ footer .ph{border-color:#e08a7d;color:#e08a7d}
     <div class="f" data-for="objekt"><label for="flaeche">Fläche in m²</label><input id="flaeche" name="flaeche" inputmode="numeric"></div>
     <div class="f w"><label for="msg">Nachricht *</label><textarea id="msg" name="msg" required></textarea><span class="err" id="e-msg"></span></div>
     <div><button class="btn ink" type="submit">Anfrage senden</button></div>
-    <div class="ok" id="ok" role="status">Danke. In dieser Vorschau ist das Formular noch nicht angebunden, es wurde nichts verschickt. Bis dahin erreichen Sie uns unter d.mischke@asia-gastro-gruppe.de.</div>
+    <p class="f w mut" style="font-size:13.5px;margin:0">Beim Absenden öffnet sich Ihr E-Mail-Programm mit einer vorbereiteten Nachricht an d.mischke@asia-gastro-gruppe.de. Es werden keine Daten auf dieser Website gespeichert. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+    <div class="ok" id="ok" role="status">Ihr E-Mail-Programm sollte sich jetzt öffnen. Falls nicht, schreiben Sie uns bitte direkt an d.mischke@asia-gastro-gruppe.de.</div>
    </form>
   </div>
  </section>
@@ -271,8 +271,7 @@ footer .ph{border-color:#e08a7d;color:#e08a7d}
    <p class="small" style="margin-top:14px">Standortentwicklung, Planung, Sourcing und Betrieb asiatischer Restaurants.<br>Worringer Straße 142, 40210 Düsseldorf<br>d.mischke@asia-gastro-gruppe.de<br>0151 23524580</p>
   </div>
   <div>
-   <details id="impressum"><summary>Impressum</summary><div><span class="ph">Firma, Rechtsform, Anschrift, Vertretungsberechtigte, Register, USt-IdNr., Kontakt: Angaben folgen</span></div></details>
-   <details id="datenschutz"><summary>Datenschutz</summary><div><span class="ph">Datenschutzerklärung folgt vor dem Livegang</span></div></details>
+   <nav class="legal" aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
    <p class="small" style="margin-top:20px">© 2026 Asia Gastro Gruppe</p>
   </div>
  </div>
@@ -307,6 +306,13 @@ document.getElementById("form").addEventListener("submit",e=>{
  let ok=true;
  for(const [id,eid,fn] of checks){const m=fn(document.getElementById(id).value);document.getElementById(eid).textContent=m;if(m)ok=false}
  document.getElementById("ok").style.display=ok?"block":"none";
+ if(!ok)return;
+ const v=id=>document.getElementById(id).value.trim();
+ const t=topic.options[topic.selectedIndex].text;
+ const lines=["Anliegen: "+t,"Name: "+v("name"),v("firma")&&"Firma: "+v("firma"),"E-Mail: "+v("mail"),v("tel")&&"Telefon: "+v("tel")];
+ if(topic.value==="objekt"){lines.push(v("ort")&&"Objekt: "+v("ort"),v("flaeche")&&"Fläche: "+v("flaeche")+" m²")}
+ const body=lines.filter(Boolean).join("\n")+"\n\n"+v("msg");
+ location.href="mailto:d.mischke@asia-gastro-gruppe.de?subject="+encodeURIComponent("Anfrage über asia-gastro-gruppe.de: "+t)+"&body="+encodeURIComponent(body);
 });
 }
 </script>
