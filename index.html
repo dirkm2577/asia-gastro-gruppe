@@ -41,6 +41,7 @@ header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--b
 .links a{flex:none;text-decoration:none;font-size:15px;color:var(--mut);white-space:nowrap;padding:10px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
 .links a:hover{color:var(--ink);border-color:var(--lac)}
 .photo{background-color:#2a241e;background-size:cover;background-position:center;position:relative}
+.photo .soon{position:absolute;inset:0;display:grid;place-items:center;font-family:"Bodoni Moda",Georgia,serif;font-size:clamp(30px,4vw,52px);color:var(--ivory);letter-spacing:.01em}
 .photo .tag{position:absolute;right:14px;top:14px;font-size:12px;color:#e9e2d6;border:1px dashed #e08a7d;padding:3px 9px;background:rgba(20,18,16,.55)}
 .hero{min-height:min(86svh,820px);display:grid;align-items:end;color:var(--ivory)}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,16,.25),rgba(20,18,16,.35) 40%,rgba(20,18,16,.9)),linear-gradient(90deg,rgba(20,18,16,.7),rgba(20,18,16,.15) 70%)}
@@ -153,7 +154,7 @@ footer .ph{border-color:#e08a7d;color:#e08a7d}
     <div class="in">
    <h1>Asiatische Großgastronomie. Geplant, gebaut und geführt aus einer Hand.</h1>
    <div>
-    <p>Seit mehr als 20 Jahren entwickeln wir Standorte, bauen Restaurants aus und führen sie selbst. Fünf Häuser in Nordrhein-Westfalen zeigen, wie das aussieht.</p>
+    <p>Seit mehr als 20 Jahren entwickeln wir Standorte, bauen Restaurants aus und führen sie selbst. Fünf Häuser in Nordrhein-Westfalen zeigen, wie das aussieht, ein sechstes entsteht gerade.</p>
     <div class="btns"><a class="btn solid" href="#vermieter">Objekt anbieten</a><a class="btn ghost" href="#investoren">Für Investoren</a></div>
    </div>
   </div>
@@ -170,8 +171,8 @@ footer .ph{border-color:#e08a7d;color:#e08a7d}
    </div>
    <div class="figs">
     <div class="fig"><div class="n">20<sup>+</sup></div><div class="t">Jahre Erfahrung in der Gastronomie</div></div>
-    <div class="fig"><div class="n">5</div><div class="t">Restaurants im Portfolio</div></div>
-    <div class="fig"><div class="n">4</div><div class="t">Städte in Nordrhein-Westfalen</div></div>
+    <div class="fig"><div class="n">6</div><div class="t">Restaurants, davon eines im Bau</div></div>
+    <div class="fig"><div class="n">5</div><div class="t">Städte in Nordrhein-Westfalen</div></div>
     <div class="fig"><div class="n">3</div><div class="t">Konzepte: Buffet mit Live-Cooking, Hotpot, Nudelküche</div></div>
    </div>
    <div class="strip"><img src="assets/img/g1.jpg" alt="Sushi am Buffet im Asia Zushi Grill, Essen" loading="lazy"><img src="assets/img/g2.jpg" alt="Marmoriertes Rindfleisch bei Liu's Hotpot" loading="lazy"><img src="assets/img/g3.jpg" alt="Nudelgericht bei Noodle Jin" loading="lazy"></div>
@@ -192,7 +193,7 @@ footer .ph{border-color:#e08a7d;color:#e08a7d}
   <div class="in">
    <div class="head2">
     <h2>Unsere Restaurants</h2>
-    <p class="mut" style="margin:0">Fünf Häuser in Düsseldorf, Essen, Heiligenhaus und Kerpen, vom jüngsten bis zum ältesten. Alle sind geöffnet und können besucht werden.</p>
+    <p class="mut" style="margin:0">Vom jüngsten bis zum ältesten: Gourmet Chen in Hückelhoven entsteht gerade, die fünf Häuser in Düsseldorf, Essen, Heiligenhaus und Kerpen sind geöffnet und können besucht werden.</p>
    </div>
    <div id="refs"></div>
   </div>
@@ -202,12 +203,13 @@ footer .ph{border-color:#e08a7d;color:#e08a7d}
   <div class="in two">
    <div>
     <h2>Für Eigentümer und Vermieter</h2>
-    <p style="margin-top:24px">Sie haben eine größere Gewerbefläche, die gastronomisch genutzt werden kann? Mit uns bekommen Sie einen Mieter, der das Restaurant selbst plant, ausbaut und betreibt und Ihnen laufende Häuser zeigen kann.</p>
+    <p style="margin-top:24px">Sie haben eine größere Gewerbefläche, die gastronomisch genutzt werden kann? Wir mieten langfristig oder kaufen das Objekt. In beiden Fällen bekommen Sie ein Gegenüber, das das Restaurant selbst plant, ausbaut und betreibt und Ihnen laufende Häuser zeigen kann.</p>
     <ol class="steps">
-     <li><div><b>Objekt schicken</b><span class="mut">Adresse, Fläche, Grundriss und Konditionen über das Formular.</span></div></li>
+     <li><div><b>Objekt schicken</b><span class="mut">Adresse, Fläche, Grundriss und Konditionen für Miete oder Kauf über das Formular.</span></div></li>
      <li><div><b>Prüfung</b><span class="mut">Wir prüfen Lage, Technik und Wirtschaftlichkeit und geben Ihnen eine erste Einschätzung.</span></div></li>
      <li><div><b>Besichtigung</b><span class="mut">Gemeinsamer Termin vor Ort. Auf Wunsch zeigen wir Ihnen eines unserer Restaurants.</span></div></li>
      <li><div><b>Konzept und Angebot</b><span class="mut">Nutzungskonzept, Ausbauplanung und Angaben zur Betreibergesellschaft.</span></div></li>
+     <li><div><b>Bau und Einrichtung</b><span class="mut">Unsere Restaurants werden aufwendig gebaut und eingerichtet, mit Investitionen von teilweise mehreren Millionen Euro. Diese Phase braucht deshalb oft mehr Zeit als bei kleineren Gastronomiebetrieben. Für Sie bedeutet das einen Partner, der langfristig plant und dauerhaft in Ihr Objekt investiert.</span></div></li>
     </ol>
    </div>
    <div>
@@ -218,7 +220,8 @@ footer .ph{border-color:#e08a7d;color:#e08a7d}
      <tr><th>Region</th><td>Nordrhein-Westfalen</td></tr>
      <tr><th>Nutzung</th><td>Gastronomie mit Vollküche, Abluft über Dach möglich</td></tr>
      <tr><th>Parken</th><td>Ausreichend Stellplätze für die Größe der Fläche</td></tr>
-     <tr><th>Mietdauer</th><td>Langfristig, 10 bis 20 Jahre</td></tr>
+     <tr><th>Miete</th><td>Langfristig, 10 bis 20 Jahre</td></tr>
+     <tr><th>Kauf</th><td>Geeignete Objekte erwerben wir auch</td></tr>
     </table></div>
     <div class="btns" style="margin-top:32px"><a class="btn ink" href="#kontakt" data-topic="objekt">Objekt anbieten</a></div>
    </div>
@@ -245,10 +248,10 @@ footer .ph{border-color:#e08a7d;color:#e08a7d}
    <div>
     <h2>Kontakt</h2>
     <p style="margin-top:24px">Ob Sie ein Objekt anbieten oder sich beteiligen möchten: Schreiben Sie uns, worum es geht. Wir melden uns persönlich.</p>
-    <address class="addrbox"><div><span class="mut">E-Mail</span><a href="mailto:d.mischke@asia-gastro-gruppe.de">d.mischke@asia-gastro-gruppe.de</a></div><div><span class="mut">Telefon</span><a href="tel:+4915123524580">0151 23524580</a></div><div><span class="mut">Anschrift</span>Asia Gastro Gruppe<br>Worringer Straße 142<br>40210 Düsseldorf</div></address>
+    <address class="addrbox"><div><span class="mut">Ansprechpartner</span><span>Dirk Mischke<br><span class="mut">Koordination &amp; Entwicklung</span></span></div><div><span class="mut">E-Mail</span><a href="mailto:d.mischke@asia-gastro-gruppe.de">d.mischke@asia-gastro-gruppe.de</a></div><div><span class="mut">Telefon</span><a href="tel:+4915123524580">0151 23524580</a></div><div><span class="mut">Anschrift</span>Asia Gastro Gruppe<br>Worringer Straße 142<br>40210 Düsseldorf</div></address>
    </div>
    <form id="form" novalidate>
-    <div class="f w"><label for="topic">Ihr Anliegen</label><select id="topic" name="topic"><option value="objekt">Ich biete ein Objekt an</option><option value="invest">Ich interessiere mich für eine Beteiligung</option><option value="other">Etwas anderes</option></select></div>
+    <div class="f w"><label for="topic">Ihr Anliegen</label><select id="topic" name="topic"><option value="objekt">Ich biete ein Objekt an (Miete oder Kauf)</option><option value="invest">Ich interessiere mich für eine Beteiligung</option><option value="other">Etwas anderes</option></select></div>
     <div class="f"><label for="name">Name *</label><input id="name" name="name" autocomplete="name" required><span class="err" id="e-name"></span></div>
     <div class="f"><label for="firma">Firma</label><input id="firma" name="firma" autocomplete="organization"></div>
     <div class="f"><label for="mail">E-Mail *</label><input id="mail" name="mail" type="email" autocomplete="email" required><span class="err" id="e-mail"></span></div>
@@ -288,14 +291,15 @@ const areas=[
 document.getElementById("areas").innerHTML=areas.map(a=>`<div class="area"><h3>${a.t}</h3><p>${a.p}</p><ul>${a.l.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
 const buffet="Theken mit fertigen Gerichten und mit frischen Zutaten, die direkt zubereitet werden";
 const refs=[
+ {soon:true,n:"Gourmet Chen",c:"Hückelhoven",img:null,k:"Asiatisches Buffet-Restaurant mit Spezialitäten aus verschiedenen asiatischen Ländern",f:["Derzeit im Bau"],a:"Berresheimring 1, 41836 Hückelhoven",u:null,d:null},
  {o:"Oktober 2026",n:"Noodle Jin",c:"Düsseldorf",img:"noodle",k:"Nudelküche aus Shanxi und Shaanxi",f:["Daoxiao Mian, mit der Klinge vom Teig geschabt","Biang Biang Mian, breit und von Hand gezogen","Unter einem Dach mit Liu's Hotpot"],a:"Worringer Straße 142, 40210 Düsseldorf",u:"https://noodlejin.wixsite.com/noodlejin",d:"noodlejin.wixsite.com"},
  {o:"Juni 2025",n:"Liu's Hotpot",c:"Düsseldorf",img:"liu",k:"Chongqing-Hotpot der Marke Liuyishou (刘一手)",f:["Tische mit eingebauter Abluft","Separater Raum für Gruppen","Brühen von scharfem Rotöl bis vegetarisch, eigene Saucenbar"],a:"Worringer Straße 142, 40210 Düsseldorf",u:"https://liushotpot-dus.de/",d:"liushotpot-dus.de"},
  {o:"Oktober 2024",n:"Asia Zushi Grill",c:"Essen",img:"essen",k:"Asiatisches Buffet-Restaurant mit Sushi und Mongolischem Grill",f:[buffet,"Gäste wählen die Zutaten für den Grill selbst","Vegane, glutenfreie und laktosefreie Gerichte, eigene Parkplätze"],a:"Haedenkampstraße 21, 45143 Essen",u:"https://asiazushigrill.de/",d:"asiazushigrill.de"},
  {o:"Dezember 2022",n:"Gourmet Zhou",c:"Heiligenhaus",img:"zhou",k:"Asiatisches Buffet-Restaurant mit Sushi",f:[buffet,"All you can eat & drink, dazu à la carte und Sushi to go","Mittags und abends geöffnet"],a:"Westfalenstraße 24, 42579 Heiligenhaus",u:"https://gourmet-zhou.de/",d:"gourmet-zhou.de"},
  {o:"Herbst 2016",n:"Gourmet Tempel",c:"Kerpen",img:"kerpen",k:"Asiatisches Buffet-Restaurant mit Sushi",f:[buffet,"Sushi"],a:"Am Falder 2/6a, 50171 Kerpen",u:null,d:"gourmettempelkerpen.de"}
 ];
-const tones=["#4a3a2e","#3b342c","#463729","#4f2f27","#3f3a30"];
-document.getElementById("refs").innerHTML=refs.map((r,i)=>`<article class="ref">${r.img?`<div class="photo"><img src="assets/img/${r.img}.jpg" alt="${r.n}, ${r.c}" loading="lazy" style="object-position:${r.pos||"center"}"></div>`:`<div class="photo" style="background-image:radial-gradient(110% 90% at 60% 35%,${tones[i]},#1b1713 75%)"><span class="tag">Foto folgt</span></div>`}<div><div class="city">${r.c}, eröffnet im ${r.o}</div><h3>${r.n}</h3><div class="concept">${r.k}</div><ul>${r.f.map(x=>`<li>${x}</li>`).join("")}</ul><div class="meta"><span>${r.a}</span>${r.u?`<a href="${r.u}" target="_blank" rel="noopener">${r.d}</a>`:`<span class="mut">${r.d}</span>`}</div></div></article>`).join("");
+const tones=["#2a241e","#4a3a2e","#3b342c","#463729","#4f2f27","#3f3a30"];
+document.getElementById("refs").innerHTML=refs.map((r,i)=>`<article class="ref">${r.img?`<div class="photo"><img src="assets/img/${r.img}.jpg" alt="${r.n}, ${r.c}" loading="lazy" style="object-position:${r.pos||"center"}"></div>`:`<div class="photo" style="background-image:radial-gradient(110% 90% at 60% 35%,${tones[i]},#1b1713 75%)">${r.soon?`<span class="soon">Coming soon</span>`:`<span class="tag">Foto folgt</span>`}</div>`}<div><div class="city">${r.c}, ${r.soon?"in Vorbereitung":"eröffnet im "+r.o}</div><h3>${r.n}</h3><div class="concept">${r.k}</div><ul>${r.f.map(x=>`<li>${x}</li>`).join("")}</ul><div class="meta"><span>${r.a}</span>${r.u?`<a href="${r.u}" target="_blank" rel="noopener">${r.d}</a>`:r.d?`<span class="mut">${r.d}</span>`:""}</div></div></article>`).join("");
 const topic=document.getElementById("topic");
 const sync=()=>document.querySelectorAll("[data-for]").forEach(el=>el.classList.toggle("hide",el.dataset.for!==topic.value));
 topic.addEventListener("change",sync);sync();
