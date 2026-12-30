@@ -2,7 +2,7 @@
 
 Website der Asia Gastro Gruppe (asia-gastro-gruppe.de): Standortentwicklung, Planung, Sourcing und Betrieb asiatischer Großrestaurants.
 
-Statische Seite ohne Build-Schritt: `index.html`, `impressum.html`, `datenschutz.html`, Bilder in `assets/img/`, Schriften lokal in `assets/fonts/` (Bodoni Moda und Jost, SIL Open Font License).
+Statische Seite ohne Build-Schritt: `index.html`, `impressum.html`, `datenschutz.html`, Bilder in `assets/img/`, Schriften lokal in `assets/fonts/` (Newsreader und Jost, SIL Open Font License).
 
 Veröffentlichung über GitHub Pages (Branch `main`, Ordner `/`). Die Datei `CNAME` setzt die Domain asia-gastro-gruppe.de.
 
